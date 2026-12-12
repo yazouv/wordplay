@@ -196,7 +196,7 @@
     input[type='range']::-moz-range-thumb {
         height: 1em;
         width: 1em;
-        margin-top: -0.45em;
+        border: none;
         background: var(--wordplay-foreground);
         border-radius: 50%;
     }
